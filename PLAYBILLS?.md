@@ -1,0 +1,1 @@
+PLAYBILLS are new to COH3 Essence Editor. They are pre-defined scripts.

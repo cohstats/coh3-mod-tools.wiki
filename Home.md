@@ -195,7 +195,7 @@ Welcome to the coh3-mod-tools wiki!
 |UIFireMinimapBlip|YES|YES|Show blip on map for players to see.| |
 |UIFlashAbilityButton| | |No idea - Not used?| |
 |UIRemoveMinimapBlip| | |Remove blip if you have it without duration.| |
-|UISetHUDVisibility|YES|NO|Remove parts of the HUD|Single player only. Hide Map, Abilities, Etc.|
+|UISetHUDVisibility|YES|YES|Remove parts of the HUD|Hide Map, Abilities, Etc.|
 |UIShowInfoPanel|YES|YES|Displays graphical 2 line text box top right of screen. Two lines, roughly 2-3 words and 3-4 words.|Pretty box I use for mission updates and such in multiplayer missions.|
 |UpgradeCommand| | |No idea - Not used?| |
 |UseAbility|YES|YES|Orders BG ability in game.|Great for calling in airstrikes, and any BG ability.|
